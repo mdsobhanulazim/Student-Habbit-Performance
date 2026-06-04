@@ -1,0 +1,10 @@
+Why I choose Dataset 1 among the below dataset - all relavent to Uni Student Performance??????
+
+Dataset 1: University Student Performance & Habits Dataset
+https://www.kaggle.com/datasets/robiulhasanjisan/university-student-performance-and-habits-dataset
+
+Dataset 2: Student Habits and Academic Performance Dataset
+https://www.kaggle.com/datasets/aryan208/student-habits-and-academic-performance-dataset
+
+Dataset 3: Student Lifestyle and Academic Performance Dataset
+https://www.kaggle.com/datasets/sehaj1104/student-lifestyle-and-academic-performance-dataset
